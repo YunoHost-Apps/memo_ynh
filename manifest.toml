@@ -8,7 +8,7 @@ description.en = "Collaborative sticky-note boards in real time, stored in one S
 description.fr = "Tableaux de post-it collaboratifs en temps réel, stockés dans un seul fichier SQLite"
 
 # <upstream tag>~ynh<packaging revision>
-version = "0.9.16~ynh1"
+version = "0.9.17~ynh1"
 
 maintainers = ["mrflos"]
 
@@ -82,10 +82,10 @@ ram.runtime = "200M"
     # What runs anywhere: the baseline build on amd64, which asks nothing of
     # the processor beyond plain x86-64, and the only build there is on arm64.
     [resources.sources.main]
-    amd64.url = "https://codeberg.org/mrflos/memo/releases/download/v0.9.16/memo-0.9.16-linux-amd64-baseline"
-    amd64.sha256 = "14118f74267aca4227cff7bffd5ab8f77bf891747c50ea9a083c398171a6458f"
-    arm64.url = "https://codeberg.org/mrflos/memo/releases/download/v0.9.16/memo-0.9.16-linux-arm64"
-    arm64.sha256 = "525740be4eac235f55b89eef5c20c61d5b742884a62b3ececb6671735cbef55f"
+    amd64.url = "https://codeberg.org/mrflos/memo/releases/download/v0.9.17/memo-0.9.17-linux-amd64-baseline"
+    amd64.sha256 = "471561c17d56cff3e56ed65f3cb80639c407047a42d8d4c18aa9a08ef539a8bb"
+    arm64.url = "https://codeberg.org/mrflos/memo/releases/download/v0.9.17/memo-0.9.17-linux-arm64"
+    arm64.sha256 = "a597acc222a32120452bd8048ac7b7c3e57766d600994befca0a62c595258714"
     extract = false
     rename = "memo"
     prefetch = false
@@ -99,8 +99,8 @@ ram.runtime = "200M"
     # Installed in place of the baseline one when the processor has the flag,
     # so no arm64 asset belongs here.
     [resources.sources.amd64_avx2]
-    amd64.url = "https://codeberg.org/mrflos/memo/releases/download/v0.9.16/memo-0.9.16-linux-amd64"
-    amd64.sha256 = "95ffa5d713bdd432faf0bc659a0ec322c944c488db606804ab36a7a620c800b7"
+    amd64.url = "https://codeberg.org/mrflos/memo/releases/download/v0.9.17/memo-0.9.17-linux-amd64"
+    amd64.sha256 = "75f921e76b59a121bbd791f7ad115d17e7771ab102ee3f6be027417e5ba913e4"
     extract = false
     rename = "memo"
     prefetch = false
